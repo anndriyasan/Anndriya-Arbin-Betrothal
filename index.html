@@ -1,1019 +1,361 @@
 <!DOCTYPE html>
-
 <html lang="en">
-
 <head>
-
   <meta charset="UTF-8">
-
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
   <meta name="theme-color" content="#f8f7f1">
-
-  <title>Anndriya & Arbin | Wedding Invitation</title>
-
+  <title>Anndriya &amp; Arbin | Betrothal Invitation</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
-
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
   <style>
-
     :root {
-
-      --paper: #fbfaf5;
-
+      --paper: #fffefa;
+      --ivory: #f3ead7;
       --olive: #68704c;
-
       --olive-dark: #424a32;
-
       --ink: #555943;
-
       --gold: #b6a77c;
-
-      --line: rgba(104,112,76,.34);
-
+      --wine: #8b2638;
     }
-
-    * {
-
-      box-sizing: border-box;
-
-    }
-
-    html {
-
-      scroll-behavior: smooth;
-
-    }
-
+    * { box-sizing: border-box; }
     body {
-
       margin: 0;
-
+      min-height: 100vh;
       background: #e9e8e1;
-
       color: var(--ink);
-
       font-family: "Cormorant Garamond", Georgia, serif;
-
-      font-size: 18px;
-
     }
-
+    button { font: inherit; }
     .page {
-
       width: min(100%, 760px);
-
+      min-height: 100vh;
       margin: 0 auto;
-
-      overflow: hidden;
-
+      padding: 22px;
       background: var(--paper);
-
       box-shadow: 0 0 45px rgba(38,40,29,.12);
-
     }
-
-    section {
-
-      padding: 76px 8%;
-
-      text-align: center;
-
+    .cover {
       position: relative;
-
-    }
-
-    /* OPENING SECTION */
-
-    .hero {
-
-      min-height: 790px;
-
       display: flex;
-
+      min-height: calc(100vh - 44px);
       flex-direction: column;
-
       align-items: center;
-
       justify-content: center;
-
-      padding-top: 85px;
-
-      padding-bottom: 75px;
-
-      background:
-
-        radial-gradient(
-
-          ellipse at 50% 4%,
-
-          rgba(182,167,124,.13),
-
-          transparent 36%
-
-        ),
-
-        var(--paper);
-
-    }
-
-    .floral-frame {
-
-      position: absolute;
-
-      inset: 20px;
-
-      border: 1px solid var(--line);
-
-      pointer-events: none;
-
-    }
-
-    .floral-frame:before,
-
-    .floral-frame:after {
-
-      content: "❧  ❀  ❧";
-
-      position: absolute;
-
-      left: 50%;
-
-      transform: translateX(-50%);
-
-      color: var(--olive);
-
-      background: var(--paper);
-
-      padding: 0 16px;
-
-      font-size: 27px;
-
-      letter-spacing: 5px;
-
-    }
-
-    .floral-frame:before {
-
-      top: -17px;
-
-    }
-
-    .floral-frame:after {
-
-      bottom: -17px;
-
-    }
-
-    .monogram {
-
-      color: var(--olive);
-
-      font-size: clamp(52px, 12vw, 82px);
-
-      line-height: 1;
-
-      font-style: italic;
-
-      letter-spacing: -8px;
-
-      margin: 10px 0 25px;
-
-    }
-
-    .eyebrow,
-
-    .small-caps {
-
-      font-family: Montserrat, sans-serif;
-
-      text-transform: uppercase;
-
-      letter-spacing: 2.2px;
-
-      font-size: 10px;
-
-      line-height: 1.9;
-
-    }
-
-    .parents {
-
-      max-width: 520px;
-
-      margin: 0 auto 30px;
-
-      font-size: 17px;
-
-      line-height: 1.45;
-
-    }
-
-    .names {
-
-      font-family: "Great Vibes", cursive;
-
-      font-size: clamp(55px, 11vw, 82px);
-
-      line-height: 1.15;
-
-      color: var(--olive);
-
-      margin: 12px 0;
-
-      font-weight: 400;
-
-    }
-
-    .amp {
-
-      font-family: "Great Vibes", cursive;
-
-      font-size: 42px;
-
-      color: var(--gold);
-
-      margin: 0;
-
-    }
-
-    .date-line {
-
-      margin-top: 32px;
-
-      font-size: 20px;
-
-      letter-spacing: 2px;
-
-      text-transform: uppercase;
-
-    }
-
-    .hero-place {
-
-      margin-top: 17px;
-
-      font-size: 18px;
-
-      line-height: 1.6;
-
-    }
-
-    /* SECTION TITLES */
-
-    .section-title {
-
-      font-family: "Great Vibes", cursive;
-
-      font-size: 49px;
-
-      font-weight: 400;
-
-      margin: 0 0 14px;
-
-      color: var(--olive);
-
-    }
-
-    .olive-section {
-
-      background: var(--olive);
-
-      color: #f9f7ef;
-
-    }
-
-    .olive-section .section-title {
-
-      color: #fffdf5;
-
-    }
-
-    .intro {
-
-      max-width: 520px;
-
-      margin: 0 auto;
-
-      line-height: 1.6;
-
-      font-size: 19px;
-
-    }
-
-    /* WEDDING EVENTS */
-
-    .event-grid {
-
-      display: grid;
-
-      grid-template-columns: 1fr 1fr;
-
-      gap: 18px;
-
-      margin-top: 38px;
-
-    }
-
-    .event-card {
-
-      border: 1px solid var(--line);
-
-      padding: 25px 13px;
-
-    }
-
-    .event-card .symbol {
-
-      font-size: 28px;
-
-      color: var(--olive);
-
-    }
-
-    .event-card h3 {
-
-      font-weight: 500;
-
-      font-size: 25px;
-
-      margin: 10px 0;
-
-    }
-
-    .event-card p {
-
-      margin: 5px 0;
-
-      line-height: 1.45;
-
-    }
-
-    .map-link {
-
-      display: inline-block;
-
-      margin-top: 15px;
-
-      padding: 8px 17px;
-
-      border: 1px solid currentColor;
-
-      border-radius: 30px;
-
-      color: inherit;
-
-      text-decoration: none;
-
-      font: 9px Montserrat, sans-serif;
-
-      letter-spacing: 1.2px;
-
-      text-transform: uppercase;
-
-      transition: .2s;
-
-    }
-
-    .map-link:hover {
-
-      background: var(--olive);
-
-      color: white;
-
-    }
-
-    .olive-section .map-link:hover {
-
-      background: white;
-
-      color: var(--olive);
-
-    }
-
-    /* PHOTOGRAPHS */
-
-    .photo {
-
-      width: 100%;
-
-      max-width: 520px;
-
-      aspect-ratio: 4 / 3;
-
-      margin: 38px auto 0;
-
-      display: block;
-
-      object-fit: cover;
-
-      background: linear-gradient(
-
-        135deg,
-
-        #d9d9cb,
-
-        #a6aa91
-
-      );
-
-      border: 8px solid #fff;
-
-      box-shadow: 0 8px 24px rgba(40,40,25,.10);
-
-    }
-
-    .photo-note {
-
-      font: 9px Montserrat, sans-serif;
-
-      letter-spacing: .6px;
-
-      opacity: .75;
-
-      margin-top: 10px;
-
-    }
-
-    /* COUNTDOWN */
-
-    .countdown {
-
-      display: flex;
-
-      justify-content: center;
-
-      gap: clamp(12px, 5vw, 34px);
-
-      margin: 30px 0 8px;
-
-    }
-
-    .countdown div {
-
-      min-width: 52px;
-
-    }
-
-    .countdown strong {
-
-      display: block;
-
-      font-size: clamp(27px, 6vw, 39px);
-
-      font-weight: 400;
-
-    }
-
-    .countdown span {
-
-      font: 9px Montserrat, sans-serif;
-
-      text-transform: uppercase;
-
-      letter-spacing: 1px;
-
-    }
-
-    .dress-illustration {
-
-      font-size: 46px;
-
-      margin: 22px 0 8px;
-
-    }
-
-    /* CLOSING */
-
-    .closing {
-
-      padding-top: 85px;
-
-      padding-bottom: 90px;
-
-    }
-
-    .closing .names {
-
-      font-size: clamp(48px, 10vw, 70px);
-
-    }
-
-    .footer {
-
-      background: var(--olive-dark);
-
-      color: #f8f6ed;
-
-      padding: 20px;
-
+      overflow: hidden;
+      padding: 56px 9% 45px;
       text-align: center;
-
-      font: 9px Montserrat, sans-serif;
-
+      background: radial-gradient(ellipse at 50% 4%, rgba(182,167,124,.12), transparent 38%), var(--paper);
+    }
+    .cover::before {
+      position: absolute;
+      inset: 18px;
+      border: 1px solid rgba(104,112,76,.48);
+      content: "";
+      pointer-events: none;
+    }
+    .cover::after {
+      position: absolute;
+      inset: 25px 20px;
+      border-left: 1px solid rgba(104,112,76,.25);
+      border-right: 1px solid rgba(104,112,76,.25);
+      content: "";
+      pointer-events: none;
+    }
+    .botanical {
+      position: absolute;
+      z-index: 1;
+      color: var(--olive);
+      font-size: clamp(24px, 5vw, 39px);
+      line-height: 1;
+      opacity: .8;
+      pointer-events: none;
+    }
+    .botanical.top { top: 14px; left: 50%; transform: translateX(-50%); }
+    .botanical.bottom { bottom: 11px; left: 50%; transform: translateX(-50%) rotate(180deg); }
+    .monogram {
+      margin: 0 0 21px;
+      color: var(--olive);
+      font-size: clamp(47px, 10vw, 70px);
+      font-style: italic;
+      letter-spacing: -7px;
+      line-height: 1;
+    }
+    .parents {
+      max-width: 520px;
+      margin: 0 auto 25px;
+      font-size: clamp(14px, 2.8vw, 18px);
+      line-height: 1.35;
+      text-transform: uppercase;
       letter-spacing: 1.5px;
-
     }
-
-    /* MOBILE RESPONSIVE */
-
+    .eyebrow, .small-caps {
+      font-family: Montserrat, sans-serif;
+      font-size: clamp(9px, 2vw, 11px);
+      line-height: 1.65;
+      letter-spacing: 1.6px;
+      text-transform: uppercase;
+    }
+    .names {
+      margin: 15px 0 0;
+      color: var(--olive);
+      font-family: "Great Vibes", cursive;
+      font-size: clamp(51px, 10vw, 76px);
+      font-weight: 400;
+      line-height: 1.12;
+    }
+    .amp {
+      margin: 0;
+      color: var(--gold);
+      font-family: "Great Vibes", cursive;
+      font-size: 41px;
+      line-height: 1.1;
+    }
+    .date-line {
+      margin: 27px 0 0;
+      font-size: clamp(16px, 3vw, 20px);
+      letter-spacing: 1.7px;
+      text-transform: uppercase;
+    }
+    .open-link {
+      display: inline-block;
+      margin-top: 24px;
+      padding: 10px 19px;
+      border: 1px solid rgba(104,112,76,.55);
+      border-radius: 30px;
+      color: var(--olive-dark);
+      font: 9px Montserrat, sans-serif;
+      letter-spacing: 1.4px;
+      text-decoration: none;
+      text-transform: uppercase;
+      transition: background .2s, color .2s, transform .2s;
+    }
+    .open-link:hover, .open-link:focus-visible {
+      transform: translateY(-2px);
+      background: var(--olive);
+      color: white;
+    }
+    .envelope-screen {
+      position: fixed;
+      z-index: 5;
+      inset: 0;
+      display: grid;
+      place-items: center;
+      overflow-y: auto;
+      padding: 28px 16px;
+      background: rgba(37,39,30,.76);
+      opacity: 0;
+      visibility: hidden;
+      transition: opacity .3s, visibility .3s;
+    }
+    .envelope-screen.visible { opacity: 1; visibility: visible; }
+    .envelope-stage { width: min(100%, 520px); text-align: center; }
+    .envelope-hint {
+      margin: 0 0 18px;
+      color: #fffdf6;
+      font: 10px Montserrat, sans-serif;
+      letter-spacing: 1.8px;
+      text-transform: uppercase;
+    }
+    .envelope {
+      position: relative;
+      display: block;
+      width: 100%;
+      aspect-ratio: 1.55 / 1;
+      padding: 0;
+      overflow: hidden;
+      border: 1px solid #d5c8ae;
+      border-radius: 4px;
+      background: var(--ivory);
+      box-shadow: 0 25px 65px rgba(0,0,0,.32);
+      cursor: pointer;
+      perspective: 900px;
+    }
+    .envelope::before, .envelope::after {
+      position: absolute;
+      z-index: 2;
+      inset: 0;
+      content: "";
+      pointer-events: none;
+    }
+    .envelope::before {
+      background: linear-gradient(145deg, transparent 49.7%, #e8dcc5 50%), linear-gradient(215deg, transparent 49.7%, #e4d7bf 50%);
+      clip-path: polygon(0 100%, 50% 43%, 100% 100%);
+    }
+    .envelope::after {
+      z-index: 4;
+      background: linear-gradient(35deg, transparent 49.7%, #eee3cf 50%), linear-gradient(325deg, transparent 49.7%, #e9ddc7 50%);
+      clip-path: polygon(0 0, 50% 52%, 100% 0, 100% 100%, 0 100%);
+    }
+    .envelope-flap {
+      position: absolute;
+      z-index: 5;
+      inset: 0 0 auto;
+      height: 58%;
+      background: #f7efdf;
+      clip-path: polygon(0 0, 100% 0, 50% 100%);
+      transform-origin: top center;
+      transition: transform .75s ease, z-index .01s .35s;
+      backface-visibility: hidden;
+    }
+    .seal {
+      position: absolute;
+      z-index: 6;
+      top: 51%;
+      left: 50%;
+      display: grid;
+      width: 76px;
+      height: 76px;
+      place-items: center;
+      border: 2px solid rgba(255,235,205,.52);
+      border-radius: 50%;
+      background: radial-gradient(circle at 35% 28%, #b44b58, #852337 68%, #641b2a);
+      box-shadow: 0 4px 10px rgba(71,24,28,.32), inset 0 2px 6px rgba(255,255,255,.22);
+      color: #f6e8ca;
+      font-family: "Great Vibes", cursive;
+      font-size: 31px;
+      transform: translate(-50%, -50%);
+      transition: opacity .25s, transform .4s;
+      pointer-events: none;
+    }
+    .envelope-insert {
+      position: absolute;
+      z-index: 3;
+      top: 9%;
+      left: 8%;
+      width: 84%;
+      min-height: 82%;
+      padding: 18px 20px;
+      background: #fffdf8;
+      box-shadow: 0 2px 12px rgba(72,58,37,.12);
+      color: var(--ink);
+      opacity: 0;
+      transform: translateY(28%);
+      transition: opacity .5s .25s, transform .7s .15s;
+      pointer-events: none;
+    }
+    .envelope-insert h2 {
+      margin: 4px 0 5px;
+      color: var(--olive);
+      font-family: "Great Vibes", cursive;
+      font-size: clamp(30px, 7vw, 42px);
+      font-weight: 400;
+    }
+    .insert-details { margin: 0; font-size: 15px; line-height: 1.28; }
+    .insert-rule { width: 35px; margin: 9px auto; border: 0; border-top: 1px solid var(--gold); }
+    .insert-close {
+      position: relative;
+      z-index: 8;
+      margin-top: 20px;
+      padding: 9px 16px;
+      border: 1px solid rgba(255,255,255,.65);
+      border-radius: 24px;
+      background: transparent;
+      color: white;
+      cursor: pointer;
+      font: 9px Montserrat, sans-serif;
+      letter-spacing: 1.4px;
+      text-transform: uppercase;
+    }
+    .envelope.is-open { overflow: visible; }
+    .envelope.is-open .envelope-flap { z-index: 1; transform: rotateX(180deg); }
+    .envelope.is-open .seal { opacity: 0; transform: translate(-50%, -50%) scale(.6); }
+    .envelope.is-open .envelope-insert { opacity: 1; transform: translateY(-28%); }
+    .envelope:focus-visible { outline: 3px solid #fff; outline-offset: 5px; }
     @media (max-width: 520px) {
-
-      section {
-
-        padding: 62px 7%;
-
-      }
-
-      .hero {
-
-        min-height: 720px;
-
-      }
-
-      .event-grid {
-
-        grid-template-columns: 1fr;
-
-      }
-
-      .floral-frame {
-
-        inset: 13px;
-
-      }
-
-      .parents {
-
-        font-size: 15px;
-
-      }
-
+      .page { padding: 12px; }
+      .cover { min-height: calc(100vh - 24px); padding: 48px 8% 38px; }
+      .cover::before { inset: 13px; }
+      .cover::after { inset: 20px 16px; }
+      .parents { margin-bottom: 20px; }
+      .envelope-insert { padding: 11px 10px; }
+      .envelope-insert h2 { margin: 0; font-size: clamp(25px, 7vw, 35px); }
+      .insert-details { font-size: clamp(11px, 3vw, 14px); }
+      .insert-rule { margin: 5px auto; }
+      .seal { width: 65px; height: 65px; font-size: 27px; }
     }
-
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; }
+    }
   </style>
-
 </head>
-
 <body>
+  <main class="page">
+    <section class="cover" aria-labelledby="couple-names">
+      <span class="botanical top" aria-hidden="true">❧ ❀ ❧</span>
+      <span class="botanical bottom" aria-hidden="true">❧ ❀ ❧</span>
+      <div class="monogram" aria-label="A and A">A&nbsp;&amp;&nbsp;A</div>
+      <p class="parents">
+        <strong>Santhosh Joseph &amp; Bindu Santhosh</strong><br>
+        Mannarukulam (H), Kelakam<br><br>
+        <span class="small-caps">Along with</span><br>
+        <strong>Joy C.K. &amp; Limna Joy</strong><br>
+        Cheraparambil (H), Pushpagiri
+      </p>
+      <p class="eyebrow">Request the honour of your presence at the<br>betrothal of our children</p>
+      <h1 class="names" id="couple-names">Anndriya Roselet San</h1>
+      <p class="amp" aria-hidden="true">&amp;</p>
+      <p class="names">Arbin Joy</p>
+      <p class="date-line">Saturday, January 2, 2027<br><span class="eyebrow">4:30 PM Ceremony</span></p>
+      <a class="open-link" href="#invitation" id="open-link">Open your invitation</a>
+    </section>
+  </main>
 
-<main class="page">
-
-  <!-- OPENING INVITATION -->
-
-  <section class="hero" id="home">
-
-    <div class="floral-frame"></div>
-
-    <div class="eyebrow">
-
-      Together with our families
-
+  <div class="envelope-screen" id="invitation" role="dialog" aria-modal="true" aria-label="Open the invitation envelope" aria-hidden="true">
+    <div class="envelope-stage">
+      <p class="envelope-hint" id="envelope-hint">A little note, sealed with love — tap to open</p>
+      <button class="envelope" id="envelope" type="button" aria-label="Open the ivory envelope" aria-expanded="false" aria-describedby="envelope-hint">
+        <span class="envelope-insert" aria-hidden="true">
+          <span class="small-caps">Together with our families</span>
+          <h2>Anndriya &amp; Arbin</h2>
+          <hr class="insert-rule">
+          <p class="insert-details"><strong>Betrothal Ceremony</strong><br>Saturday, January 2, 2027 · 4:30 PM<br><br><strong>San Jose Church</strong><br>Kelakam<br><br><strong>Reception to follow</strong><br>St. George Conventional Centre<br>Kelakam</p>
+        </span>
+        <span class="envelope-flap" aria-hidden="true"></span>
+        <span class="seal" aria-hidden="true">A&amp;A</span>
+      </button>
+      <button class="insert-close" id="close-invitation" type="button">Close invitation</button>
     </div>
-
-    <div class="monogram">
-
-      A&nbsp;&amp;&nbsp;A
-
-    </div>
-
-    <div class="parents">
-
-      <strong>
-
-        Santhosh Joseph &amp; Bindu Santhosh
-
-      </strong>
-
-      <br>
-
-      Mannarukulam (H), Kelakam
-
-      <br><br>
-
-      <span class="small-caps">
-
-        along with
-
-      </span>
-
-      <br>
-
-      <strong>
-
-        Joy C.K. &amp; Limna Joy
-
-      </strong>
-
-      <br>
-
-      Cheraparambil (H), Pushpagiri
-
-    </div>
-
-    <div class="eyebrow">
-
-      Request the honour of your presence
-
-      <br>
-
-      at the wedding of their children
-
-    </div>
-
-    <h1 class="names">
-
-      Anndriya Roselet San
-
-    </h1>
-
-    <div class="amp">&amp;</div>
-
-    <div class="names">
-
-      Arbin Joy
-
-    </div>
-
-    <div class="date-line">
-
-      Saturday · January 2, 2027
-
-    </div>
-
-    <div class="hero-place">
-
-      4:30 PM Ceremony
-
-      <br>
-
-      <strong>San Jose Church</strong>
-
-      <br>
-
-      Kelakam
-
-    </div>
-
-  </section>
-
-  <!-- OUR STORY -->
-
-  <section>
-
-    <h2 class="section-title">
-
-      With joyful hearts
-
-    </h2>
-
-    <p class="intro">
-
-      We invite you to share in our happiness
-
-      and celebrate the beginning of our forever.
-
-    </p>
-
-    <!-- Replace couple-1.jpg with your couple photograph -->
-
-    <img
-
-      class="photo"
-
-      src="couple-1.jpg"
-
-      alt="Anndriya and Arbin together"
-
-      onerror="this.style.display='none'"
-
-    >
-
-    <p class="photo-note">
-
-      A DAY MADE MORE BEAUTIFUL WITH YOU
-
-    </p>
-
-  </section>
-
-  <!-- WEDDING CEREMONY AND RECEPTION -->
-
-  <section class="olive-section">
-
-    <h2 class="section-title">
-
-      The celebration
-
-    </h2>
-
-    <p class="intro">
-
-      A day of love, blessings and beautiful memories.
-
-      We would be delighted to celebrate with you.
-
-    </p>
-
-    <div class="event-grid">
-
-      <!-- CEREMONY -->
-
-      <div class="event-card">
-
-        <div class="symbol">♧</div>
-
-        <h3>Ceremony</h3>
-
-        <p class="small-caps">
-
-          4:30 PM
-
-        </p>
-
-        <p>
-
-          <strong>San Jose Church</strong>
-
-          <br>
-
-          Kelakam
-
-        </p>
-
-        <a
-
-          class="map-link"
-
-          target="_blank"
-
-          rel="noopener"
-
-          href="https://www.google.com/maps/search/?api=1&query=San+Jose+Church+Kelakam+Kerala+India"
-
-        >
-
-          View location
-
-        </a>
-
-      </div>
-
-      <!-- RECEPTION -->
-
-      <div class="event-card">
-
-        <div class="symbol">❧</div>
-
-        <h3>Reception</h3>
-
-        <p class="small-caps">
-
-          To follow
-
-        </p>
-
-        <p>
-
-          <strong>
-
-            St. George Conventional Centre
-
-          </strong>
-
-          <br>
-
-          Kelakam
-
-        </p>
-
-        <a
-
-          class="map-link"
-
-          target="_blank"
-
-          rel="noopener"
-
-          href="https://www.google.com/maps/search/?api=1&query=St+George+Conventional+Centre+Kelakam+Kerala+India"
-
-        >
-
-          View location
-
-        </a>
-
-      </div>
-
-    </div>
-
-  </section>
-
-  <!-- COUNTDOWN -->
-
-  <section>
-
-    <h2 class="section-title">
-
-      Until we say "I do"
-
-    </h2>
-
-    <p class="eyebrow">
-
-      The countdown to our special day
-
-    </p>
-
-    <div class="countdown" aria-live="polite">
-
-      <div>
-
-        <strong id="days">--</strong>
-
-        <span>Days</span>
-
-      </div>
-
-      <div>
-
-        <strong id="hours">--</strong>
-
-        <span>Hours</span>
-
-      </div>
-
-      <div>
-
-        <strong id="minutes">--</strong>
-
-        <span>Minutes</span>
-
-      </div>
-
-      <div>
-
-        <strong id="seconds">--</strong>
-
-        <span>Seconds</span>
-
-      </div>
-
-    </div>
-
-    <p class="intro">
-
-      January 2, 2027 · Kelakam
-
-    </p>
-
-  </section>
-
-  <!-- CLOSING MESSAGE -->
-
-  <section class="olive-section">
-
-    <h2 class="section-title">
-
-      A little note
-
-    </h2>
-
-    <p class="intro">
-
-      Your presence and blessings are the most precious
-
-      gifts we could ask for.
-
-      We look forward to celebrating this special day
-
-      with you.
-
-    </p>
-
-    <div class="dress-illustration">
-
-      ❦
-
-    </div>
-
-    <p class="small-caps">
-
-      With love &amp; gratitude
-
-    </p>
-
-    <div class="names" style="font-size:58px">
-
-      Anndriya &amp; Arbin
-
-    </div>
-
-  </section>
-
-  <!-- FINAL SECTION -->
-
-  <section class="closing">
-
-    <div class="eyebrow">
-
-      Save the date
-
-    </div>
-
-    <div class="monogram">
-
-      A &amp; A
-
-    </div>
-
-    <p class="date-line">
-
-      January 2, 2027
-
-    </p>
-
-    <p class="intro">
-
-      We can't wait to celebrate with you!
-
-    </p>
-
-  </section>
-
-  <div class="footer">
-
-    MADE WITH LOVE · AN N D R I Y A &amp; A R B I N
-
   </div>
 
-</main>
+  <script>
+    const screen = document.getElementById('invitation');
+    const openLink = document.getElementById('open-link');
+    const envelope = document.getElementById('envelope');
+    const closeButton = document.getElementById('close-invitation');
+    const hint = document.getElementById('envelope-hint');
 
-<!-- COUNTDOWN JAVASCRIPT -->
+    function showEnvelope(event) {
+      if (event) event.preventDefault();
+      screen.classList.add('visible');
+      screen.setAttribute('aria-hidden', 'false');
+      document.body.style.overflow = 'hidden';
+      envelope.focus();
+    }
 
-<script>
+    function closeEnvelope() {
+      screen.classList.remove('visible');
+      screen.setAttribute('aria-hidden', 'true');
+      envelope.classList.remove('is-open');
+      envelope.setAttribute('aria-expanded', 'false');
+      hint.textContent = 'A little note, sealed with love — tap to open';
+      document.body.style.overflow = '';
+      openLink.focus();
+    }
 
-  // Wedding date: January 2, 2027
-
-  // Ceremony time: 4:30 PM India Standard Time
-
-  const weddingDate =
-
-    new Date("2027-01-02T16:30:00+05:30").getTime();
-
-  function updateCountdown() {
-
-    const distance = weddingDate - Date.now();
-
-    const safeDistance = Math.max(0, distance);
-
-    const values = {
-
-      days: Math.floor(
-
-        safeDistance / 86400000
-
-      ),
-
-      hours: Math.floor(
-
-        (safeDistance % 86400000) / 3600000
-
-      ),
-
-      minutes: Math.floor(
-
-        (safeDistance % 3600000) / 60000
-
-      ),
-
-      seconds: Math.floor(
-
-        (safeDistance % 60000) / 1000
-
-      )
-
-    };
-
-    Object.entries(values).forEach(([id, value]) => {
-
-      document.getElementById(id).textContent =
-
-        String(value).padStart(2, "0");
-
+    openLink.addEventListener('click', showEnvelope);
+    envelope.addEventListener('click', () => {
+      const isOpen = envelope.classList.toggle('is-open');
+      envelope.setAttribute('aria-expanded', String(isOpen));
+      hint.textContent = isOpen ? 'Your invitation is inside' : 'A little note, sealed with love — tap to open';
     });
-
-  }
-
-  updateCountdown();
-
-  setInterval(updateCountdown, 1000);
-
-</script>
-
+    closeButton.addEventListener('click', closeEnvelope);
+    screen.addEventListener('click', event => {
+      if (event.target === screen) closeEnvelope();
+    });
+    document.addEventListener('keydown', event => {
+      if (event.key === 'Escape' && screen.classList.contains('visible')) closeEnvelope();
+    });
+  </script>
 </body>
-
 </html>
