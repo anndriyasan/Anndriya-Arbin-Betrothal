@@ -16,7 +16,9 @@
 
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cinzel:wght@400;500;600&family=Great+Vibes&family=Lancelot&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<!-- UPDATED FONTS: LANCELOT REMOVED -->
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cinzel:wght@400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 
 <style>
 
@@ -140,7 +142,7 @@ button {
 
 .envelope-heading h1 {
 
-  font-family: "Lancelot", serif;
+  font-family: "Cormorant Garamond", serif;
 
   font-size: clamp(42px, 10vw, 65px);
 
@@ -246,11 +248,13 @@ button {
 
 .envelope-letter strong {
 
-  font-family: "Lancelot", serif;
+  font-family: "Cormorant Garamond", serif;
 
   font-size: 45px;
 
-  font-weight: 400;
+  font-weight: 500;
+
+  font-style: italic;
 
   color: var(--gold);
 
@@ -514,7 +518,7 @@ section {
 
 }
 
-/* FLORAL FRAME */
+/* SIMPLE FRAME - NO VINES OR FLORAL ORNAMENTS */
 
 .floral-frame {
 
@@ -528,49 +532,15 @@ section {
 
 }
 
-.floral-frame:before,
-
-.floral-frame:after {
-
-  content: "❧  ❀  ❧";
-
-  position: absolute;
-
-  left: 50%;
-
-  transform: translateX(-50%);
-
-  background: var(--paper);
-
-  color: var(--olive);
-
-  padding: 0 15px;
-
-  font-size: 27px;
-
-  letter-spacing: 5px;
-
-}
-
-.floral-frame:before {
-
-  top: -18px;
-
-}
-
-.floral-frame:after {
-
-  bottom: -18px;
-
-}
-
 /* FIRST PAGE TEXT */
 
 .monogram {
 
-  font-family: "Lancelot", serif;
+  font-family: "Cormorant Garamond", serif;
 
   font-size: clamp(60px, 13vw, 90px);
+
+  font-style: italic;
 
   color: var(--olive);
 
@@ -584,13 +554,13 @@ section {
 
 .small-caps {
 
-  font-family: "Lancelot", serif;
+  font-family: "Cinzel", serif;
 
   letter-spacing: 1.5px;
 
-  font-size: 17px;
+  font-size: 12px;
 
-  line-height: 1.7;
+  line-height: 1.9;
 
   text-transform: none;
 
@@ -612,11 +582,11 @@ section {
 
 .names {
 
-  font-family: "Montserrat", sans-serif;
+  font-family: "Cormorant Garamond", serif;
 
-  font-size: clamp(55px, 11vw, 82px);
+  font-size: clamp(48px, 10vw, 76px);
 
-  line-height: 1.2;
+  line-height: 1.15;
 
   color: var(--olive);
 
@@ -630,15 +600,17 @@ section {
 
 .amp {
 
-  font-family: "New Icon Script", cursive;
+  font-family: "Great Vibes", cursive;
 
-  font-size: 45px;
+  font-size: 55px;
 
   color: var(--gold);
 
   margin: 0;
 
   text-transform: none;
+
+  line-height: 1.1;
 
 }
 
@@ -650,7 +622,9 @@ section {
 
 .section-title {
 
-  font-family: "Lancelot", serif;
+  font-family: "Cormorant Garamond", serif;
+
+  font-style: italic;
 
   font-size: 48px;
 
@@ -746,7 +720,41 @@ section {
 
   border: 1px solid rgba(255,255,255,.55);
 
-  padding: 27px 13px;
+  padding: 20px 13px 27px;
+
+  transition: transform .4s ease, box-shadow .4s ease;
+
+}
+
+.event-card:hover {
+
+  transform: translateY(-5px);
+
+  box-shadow: 0 10px 25px rgba(0,0,0,.12);
+
+}
+
+/* NEW SKETCH PHOTOS INSIDE EVENT CARDS */
+
+.event-sketch {
+
+  width: 100%;
+
+  height: 190px;
+
+  object-fit: cover;
+
+  display: block;
+
+  margin: 0 auto 23px;
+
+  padding: 5px;
+
+  background: #f5eddd;
+
+  border: 1px solid #d9c9a5;
+
+  filter: sepia(35%) saturate(65%);
 
 }
 
@@ -760,9 +768,11 @@ section {
 
 .event-card h3 {
 
-  font-family: "Lancelot", serif;
+  font-family: "Cormorant Garamond", serif;
 
-  font-weight: 400;
+  font-style: italic;
+
+  font-weight: 500;
 
   font-size: 35px;
 
@@ -802,6 +812,16 @@ section {
 
   text-transform: uppercase;
 
+  transition: background .3s ease, color .3s ease;
+
+}
+
+.map-link:hover {
+
+  background: #f9f5e9;
+
+  color: var(--dark-olive);
+
 }
 
 /* COUNTDOWN */
@@ -828,6 +848,8 @@ section {
 
   display: block;
 
+  font-family: "Cormorant Garamond", serif;
+
   font-size: clamp(28px, 6vw, 40px);
 
   font-weight: 400;
@@ -848,6 +870,32 @@ section {
 
 }
 
+/* NEW CLOSING PHOTO */
+
+.closing-photo {
+
+  width: 100%;
+
+  max-width: 430px;
+
+  aspect-ratio: 16 / 9;
+
+  display: block;
+
+  object-fit: cover;
+
+  margin: 0 auto 35px;
+
+  padding: 7px;
+
+  background: #fffdf6;
+
+  border: 1px solid var(--gold);
+
+  box-shadow: 0 8px 24px rgba(40,40,25,.13);
+
+}
+
 /* CLOSING */
 
 .closing {
@@ -855,6 +903,20 @@ section {
   padding-top: 85px;
 
   padding-bottom: 90px;
+
+}
+
+.date-line {
+
+  font-family: "Cinzel", serif;
+
+  font-size: 13px;
+
+  letter-spacing: 2px;
+
+  color: var(--olive);
+
+  margin: 15px 0;
 
 }
 
@@ -917,6 +979,12 @@ section {
     width: 82vw;
 
     max-width: 340px;
+
+  }
+
+  .event-sketch {
+
+    height: 220px;
 
   }
 
@@ -1002,7 +1070,7 @@ section {
 
 <main class="page">
 
-  <!-- FIRST PAGE: NO DATE OR VENUE -->
+  <!-- FIRST PAGE: ORIGINAL WORDING, NO VINES -->
 
   <section class="hero" id="home">
 
@@ -1138,7 +1206,21 @@ section {
 
     <div class="event-grid">
 
+      <!-- CEREMONY -->
+
       <div class="event-card">
+
+        <img
+
+          class="event-sketch"
+
+          src="ceremony-sketch.png"
+
+          alt="Sketch of San Jose Church"
+
+          onerror="this.style.display='none'"
+
+        >
 
         <div class="symbol">♧</div>
 
@@ -1172,7 +1254,21 @@ section {
 
       </div>
 
+      <!-- RECEPTION -->
+
       <div class="event-card">
+
+        <img
+
+          class="event-sketch"
+
+          src="reception-sketch.png"
+
+          alt="Sketch of St. George Conventional Centre"
+
+          onerror="this.style.display='none'"
+
+        >
 
         <div class="symbol">❧</div>
 
@@ -1274,6 +1370,20 @@ section {
 
   <section class="olive-section">
 
+    <!-- NEW PHOTO ABOVE THE CLOSING MESSAGE -->
+
+    <img
+
+      class="closing-photo"
+
+      src="couple-2.jpg"
+
+      alt="Anndriya and Arbin"
+
+      onerror="this.style.display='none'"
+
+    >
+
     <h2 class="section-title">
 
       A Little Note
@@ -1304,7 +1414,7 @@ section {
 
     </p>
 
-    <div class="names" style="font-size:58px">
+    <div class="names" style="font-size:58px;color:#fffaf0">
 
       Anndriya & Arbin
 
