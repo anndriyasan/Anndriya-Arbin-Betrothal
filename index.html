@@ -16,7 +16,7 @@
 
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cinzel:wght@400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cinzel:wght@400;500;600&family=Great+Vibes&family=Lancelot&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 
 <style>
 
@@ -72,11 +72,11 @@ button {
 
 }
 
-/* =====================================
+/* =================================
 
-   ENVELOPE INTRO SCREEN
+   ENVELOPE INTRO
 
-===================================== */
+================================= */
 
 .envelope-screen {
 
@@ -94,17 +94,7 @@ button {
 
   flex-direction: column;
 
-  background:
-
-    radial-gradient(
-
-      ellipse at center,
-
-      #fffdf6 0%,
-
-      #eee8d9 100%
-
-    );
+  background: radial-gradient(ellipse at center, #fffdf6 0%, #eee8d9 100%);
 
   transition: opacity 1s ease, visibility 1s ease;
 
@@ -150,11 +140,9 @@ button {
 
 .envelope-heading h1 {
 
-  font-family: "Cormorant Garamond", serif;
+  font-family: "Lancelot", serif;
 
-  font-style: italic;
-
-  font-size: clamp(40px, 10vw, 62px);
+  font-size: clamp(42px, 10vw, 65px);
 
   font-weight: 400;
 
@@ -178,13 +166,9 @@ button {
 
   perspective: 1000px;
 
-  filter:
-
-    drop-shadow(0 20px 25px rgba(65,55,35,.20));
+  filter: drop-shadow(0 20px 25px rgba(65,55,35,.20));
 
 }
-
-/* ANTIQUE PAPER TEXTURE */
 
 .paper-texture {
 
@@ -228,9 +212,7 @@ button {
 
   bottom: 5%;
 
-  background:
-
-    linear-gradient(135deg,#fffdf7,#f2eadb);
+  background: linear-gradient(135deg,#fffdf7,#f2eadb);
 
   border: 1px solid #d8cba9;
 
@@ -264,11 +246,9 @@ button {
 
 .envelope-letter strong {
 
-  font-family: "Cormorant Garamond", serif;
+  font-family: "Lancelot", serif;
 
-  font-style: italic;
-
-  font-size: 42px;
+  font-size: 45px;
 
   font-weight: 400;
 
@@ -300,9 +280,7 @@ button {
 
   z-index: 3;
 
-  background:
-
-    linear-gradient(120deg,#eee5d3,#faf5e9);
+  background: linear-gradient(120deg,#eee5d3,#faf5e9);
 
   clip-path: polygon(0 0,50% 53%,0 100%);
 
@@ -312,9 +290,7 @@ button {
 
   z-index: 3;
 
-  background:
-
-    linear-gradient(240deg,#e9dfcb,#faf4e7);
+  background: linear-gradient(240deg,#e9dfcb,#faf4e7);
 
   clip-path: polygon(100% 0,50% 53%,100% 100%);
 
@@ -324,15 +300,13 @@ button {
 
   z-index: 4;
 
-  background:
-
-    linear-gradient(0deg,#e5dac4,#f8f0df);
+  background: linear-gradient(0deg,#e5dac4,#f8f0df);
 
   clip-path: polygon(0 100%,50% 47%,100% 100%);
 
 }
 
-/* TOP TRIANGULAR FLAP */
+/* ENVELOPE FLAP */
 
 .envelope-flap {
 
@@ -366,7 +340,7 @@ button {
 
 }
 
-/* BURGUNDY WAX SEAL */
+/* WAX SEAL */
 
 .wax-button {
 
@@ -398,19 +372,7 @@ button {
 
   font-weight: 600;
 
-  background:
-
-    radial-gradient(
-
-      circle at 32% 25%,
-
-      #a95650,
-
-      #762f32 55%,
-
-      #4e2025
-
-    );
+  background: radial-gradient(circle at 32% 25%, #a95650, #762f32 55%, #4e2025);
 
   box-shadow:
 
@@ -430,7 +392,7 @@ button {
 
 }
 
-/* ENVELOPE OPENING */
+/* OPENING ANIMATION */
 
 .envelope.open .envelope-flap {
 
@@ -476,19 +438,15 @@ button {
 
 @keyframes gentlePulse {
 
-  50% {
-
-    opacity: .45;
-
-  }
+  50% { opacity: .45; }
 
 }
 
-/* =====================================
+/* =================================
 
-   MAIN WEDDING INVITATION
+   MAIN INVITATION
 
-===================================== */
+================================= */
 
 .invitation {
 
@@ -518,8 +476,6 @@ button {
 
   overflow: hidden;
 
-  box-shadow: 0 0 45px rgba(38,40,29,.12);
-
 }
 
 section {
@@ -532,11 +488,11 @@ section {
 
 }
 
-/* =====================================
+/* =================================
 
-   FIRST PAGE
+   FIRST INVITATION PAGE
 
-===================================== */
+================================= */
 
 .hero {
 
@@ -552,21 +508,13 @@ section {
 
   background:
 
-    radial-gradient(
-
-      ellipse at center top,
-
-      rgba(182,167,124,.15),
-
-      transparent 50%
-
-    ),
+    radial-gradient(ellipse at center top, rgba(182,167,124,.15), transparent 50%),
 
     var(--paper);
 
 }
 
-/* VINTAGE FRAME */
+/* FLORAL FRAME */
 
 .floral-frame {
 
@@ -616,17 +564,17 @@ section {
 
 }
 
-/* TYPOGRAPHY */
+/* FIRST PAGE TEXT */
 
 .monogram {
 
-  font-family: "Cinzel", serif;
+  font-family: "Lancelot", serif;
 
-  font-size: clamp(50px, 12vw, 82px);
+  font-size: clamp(60px, 13vw, 90px);
 
   color: var(--olive);
 
-  letter-spacing: -5px;
+  letter-spacing: 0;
 
   margin: 12px 0 25px;
 
@@ -636,15 +584,15 @@ section {
 
 .small-caps {
 
-  font-family: "Cinzel", serif;
+  font-family: "Lancelot", serif;
 
-  letter-spacing: 2.5px;
+  letter-spacing: 1.5px;
 
-  font-size: 10px;
+  font-size: 17px;
 
-  line-height: 2;
+  line-height: 1.7;
 
-  text-transform: uppercase;
+  text-transform: none;
 
 }
 
@@ -654,11 +602,13 @@ section {
 
   margin: 0 auto 30px;
 
-  font-size: 17px;
+  font-size: 18px;
 
   line-height: 1.6;
 
 }
+
+/* COUPLE'S NAMES */
 
 .names {
 
@@ -692,43 +642,17 @@ section {
 
 }
 
-.date-line {
-
-  font-family: "Cinzel", serif;
-
-  margin-top: 30px;
-
-  font-size: 16px;
-
-  letter-spacing: 2px;
-
-  text-transform: uppercase;
-
-}
-
-.hero-place {
-
-  margin-top: 17px;
-
-  font-size: 17px;
-
-  line-height: 1.7;
-
-}
-
-/* =====================================
+/* =================================
 
    GENERAL SECTIONS
 
-===================================== */
+================================= */
 
 .section-title {
 
-  font-family: "Cormorant Garamond", serif;
+  font-family: "Lancelot", serif;
 
-  font-style: italic;
-
-  font-size: 43px;
+  font-size: 48px;
 
   font-weight: 400;
 
@@ -766,11 +690,7 @@ section {
 
 }
 
-/* =====================================
-
-   PHOTOGRAPHS
-
-===================================== */
+/* PHOTOGRAPHS */
 
 .photo {
 
@@ -808,11 +728,7 @@ section {
 
 }
 
-/* =====================================
-
-   WEDDING EVENTS
-
-===================================== */
+/* WEDDING EVENTS */
 
 .event-grid {
 
@@ -844,13 +760,11 @@ section {
 
 .event-card h3 {
 
-  font-family: "Cormorant Garamond", serif;
-
-  font-style: italic;
+  font-family: "Lancelot", serif;
 
   font-weight: 400;
 
-  font-size: 32px;
+  font-size: 35px;
 
   margin: 10px 0;
 
@@ -890,11 +804,7 @@ section {
 
 }
 
-/* =====================================
-
-   COUNTDOWN
-
-===================================== */
+/* COUNTDOWN */
 
 .countdown {
 
@@ -938,11 +848,7 @@ section {
 
 }
 
-/* =====================================
-
-   CLOSING
-
-===================================== */
+/* CLOSING */
 
 .closing {
 
@@ -972,11 +878,7 @@ section {
 
 }
 
-/* =====================================
-
-   MOBILE RESPONSIVE
-
-===================================== */
+/* MOBILE */
 
 @media(max-width:520px) {
 
@@ -1006,7 +908,7 @@ section {
 
   .parents {
 
-    font-size: 15px;
+    font-size: 16px;
 
   }
 
@@ -1042,21 +944,17 @@ section {
 
 <body>
 
-<!-- =====================================
-
-     SEALED ENVELOPE
-
-===================================== -->
+<!-- ENVELOPE INTRO -->
 
 <div class="envelope-screen" id="envelopeScreen">
 
   <div class="envelope-heading">
 
-    <p>YOU ARE CORDIALLY INVITED</p>
+    <p>You are cordially invited</p>
 
     <h1>A Special Invitation</h1>
 
-    <p>ANNDriya & ARBIN · 02 JANUARY 2027</p>
+    <p>Anndriya & Arbin</p>
 
   </div>
 
@@ -1066,11 +964,11 @@ section {
 
     <div class="envelope-letter">
 
-      <span>THE WEDDING OF</span>
+      <span>The wedding of</span>
 
       <strong>A & A</strong>
 
-      <span>WITH LOVE</span>
+      <span>With love</span>
 
     </div>
 
@@ -1082,13 +980,7 @@ section {
 
     <div class="envelope-flap"></div>
 
-    <button
-
-      class="wax-button"
-
-      id="openSeal"
-
-      aria-label="Open wedding invitation">
+    <button class="wax-button" id="openSeal" aria-label="Open wedding invitation">
 
       A&A
 
@@ -1098,23 +990,19 @@ section {
 
   <div class="open-instruction">
 
-    CLICK THE WAX SEAL TO OPEN
+    Click the wax seal to open
 
   </div>
 
 </div>
 
-<!-- =====================================
-
-     MAIN WEDDING INVITATION
-
-===================================== -->
+<!-- MAIN WEDDING INVITATION -->
 
 <div class="invitation" id="invitation">
 
 <main class="page">
 
-  <!-- FIRST PAGE -->
+  <!-- FIRST PAGE: NO DATE OR VENUE -->
 
   <section class="hero" id="home">
 
@@ -1146,11 +1034,7 @@ section {
 
       <br><br>
 
-      <span class="small-caps">
-
-        Along with
-
-      </span>
+      <span class="small-caps">Along with</span>
 
       <br>
 
@@ -1194,26 +1078,6 @@ section {
 
     </div>
 
-    <div class="date-line">
-
-      Saturday · January 2, 2027
-
-    </div>
-
-    <div class="hero-place">
-
-      4:30 PM Ceremony
-
-      <br>
-
-      <strong>San Jose Church</strong>
-
-      <br>
-
-      Kelakam
-
-    </div>
-
   </section>
 
   <!-- OUR STORY -->
@@ -1254,7 +1118,7 @@ section {
 
   </section>
 
-  <!-- WEDDING CELEBRATION -->
+  <!-- CELEBRATION DETAILS -->
 
   <section class="olive-section">
 
@@ -1280,11 +1144,7 @@ section {
 
         <h3>Ceremony</h3>
 
-        <p class="small-caps">
-
-          4:30 PM
-
-        </p>
+        <p class="small-caps">4:30 PM</p>
 
         <p>
 
@@ -1318,11 +1178,7 @@ section {
 
         <h3>Reception</h3>
 
-        <p class="small-caps">
-
-          To follow
-
-        </p>
+        <p class="small-caps">To follow</p>
 
         <p>
 
@@ -1496,11 +1352,7 @@ section {
 
 </div>
 
-<!-- =====================================
-
-     JAVASCRIPT
-
-===================================== -->
+<!-- JAVASCRIPT -->
 
 <script>
 
@@ -1558,11 +1410,7 @@ function updateCountdown() {
 
   const values = {
 
-    days: Math.floor(
-
-      safeDistance / 86400000
-
-    ),
+    days: Math.floor(safeDistance / 86400000),
 
     hours: Math.floor(
 
