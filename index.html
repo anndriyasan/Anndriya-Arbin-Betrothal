@@ -16,8 +16,6 @@
 
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 
-<!-- UPDATED FONTS: LANCELOT REMOVED -->
-
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Cinzel:wght@400;500;600&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
 
 <style>
@@ -152,8 +150,6 @@ button {
 
   margin: 5px 0;
 
-  text-transform: none;
-
 }
 
 /* ENVELOPE */
@@ -259,8 +255,6 @@ button {
   color: var(--gold);
 
   margin: 10px 0;
-
-  text-transform: none;
 
 }
 
@@ -518,7 +512,7 @@ section {
 
 }
 
-/* SIMPLE FRAME - NO VINES OR FLORAL ORNAMENTS */
+/* SIMPLE FRAME */
 
 .floral-frame {
 
@@ -594,8 +588,6 @@ section {
 
   font-weight: 400;
 
-  text-transform: none;
-
 }
 
 .amp {
@@ -607,8 +599,6 @@ section {
   color: var(--gold);
 
   margin: 0;
-
-  text-transform: none;
 
   line-height: 1.1;
 
@@ -633,8 +623,6 @@ section {
   margin: 0 0 15px;
 
   color: var(--olive);
-
-  text-transform: none;
 
 }
 
@@ -702,7 +690,11 @@ section {
 
 }
 
-/* WEDDING EVENTS */
+/* =================================
+
+   WEDDING EVENTS
+
+================================= */
 
 .event-grid {
 
@@ -718,9 +710,15 @@ section {
 
 .event-card {
 
-  border: 1px solid rgba(255,255,255,.55);
+  position: relative;
 
-  padding: 20px 13px 27px;
+  padding: 0;
+
+  border: 1px solid #d9c9a5;
+
+  overflow: hidden;
+
+  background: #f5eddd;
 
   transition: transform .4s ease, box-shadow .4s ease;
 
@@ -734,39 +732,75 @@ section {
 
 }
 
-/* NEW SKETCH PHOTOS INSIDE EVENT CARDS */
+/* IMAGE FRAME */
+
+.event-image {
+
+  position: relative;
+
+  width: 100%;
+
+  height: 300px;
+
+  background: #f5eddd;
+
+  overflow: hidden;
+
+  display: flex;
+
+  align-items: center;
+
+  justify-content: center;
+
+}
 
 .event-sketch {
 
   width: 100%;
 
-  height: 190px;
+  height: 100%;
 
-  object-fit: cover;
+  object-fit: contain;
 
   display: block;
 
-  margin: 0 auto 23px;
+  padding: 8px;
 
-  padding: 5px;
-
-  background: #f5eddd;
-
-  border: 1px solid #d9c9a5;
-
-  filter: sepia(35%) saturate(65%);
+  filter: sepia(20%) saturate(75%);
 
 }
 
-.event-card .symbol {
+/* TEXT OVER PHOTO */
 
-  font-size: 30px;
+.event-overlay {
 
-  color: #e4d3a6;
+  position: absolute;
+
+  bottom: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  padding: 18px 10px;
+
+  background: rgba(251,248,239,.93);
+
+  color: var(--dark-olive);
+
+  text-align: center;
 
 }
 
-.event-card h3 {
+.event-overlay .symbol {
+
+  font-size: 25px;
+
+  color: var(--gold);
+
+}
+
+.event-overlay h3 {
 
   font-family: "Cormorant Garamond", serif;
 
@@ -774,33 +808,45 @@ section {
 
   font-weight: 500;
 
-  font-size: 35px;
+  font-size: 34px;
 
-  margin: 10px 0;
+  margin: 3px 0;
+
+  color: var(--dark-olive);
+
+}
+
+.event-overlay p {
+
+  margin: 4px 0;
+
+  line-height: 1.5;
+
+  color: var(--dark-olive);
 
 }
 
-.event-card p {
+.event-overlay .small-caps {
 
-  margin: 7px 0;
-
-  line-height: 1.7;
+  font-size: 11px;
 
 }
+
+/* MAP BUTTON */
 
 .map-link {
 
   display: inline-block;
 
-  margin-top: 15px;
+  margin: 15px auto 20px;
 
   padding: 10px 18px;
 
-  border: 1px solid currentColor;
+  border: 1px solid var(--dark-olive);
 
   border-radius: 30px;
 
-  color: inherit;
+  color: var(--dark-olive);
 
   text-decoration: none;
 
@@ -818,13 +864,17 @@ section {
 
 .map-link:hover {
 
-  background: #f9f5e9;
+  background: var(--dark-olive);
 
-  color: var(--dark-olive);
+  color: #f9f5e9;
 
 }
 
-/* COUNTDOWN */
+/* =================================
+
+   COUNTDOWN
+
+================================= */
 
 .countdown {
 
@@ -870,33 +920,11 @@ section {
 
 }
 
-/* NEW CLOSING PHOTO */
+/* =================================
 
-.closing-photo {
+   FINAL CLOSING PAGE
 
-  width: 100%;
-
-  max-width: 430px;
-
-  aspect-ratio: 16 / 9;
-
-  display: block;
-
-  object-fit: cover;
-
-  margin: 0 auto 35px;
-
-  padding: 7px;
-
-  background: #fffdf6;
-
-  border: 1px solid var(--gold);
-
-  box-shadow: 0 8px 24px rgba(40,40,25,.13);
-
-}
-
-/* CLOSING */
+================================= */
 
 .closing {
 
@@ -940,7 +968,11 @@ section {
 
 }
 
-/* MOBILE */
+/* =================================
+
+   MOBILE RESPONSIVE
+
+================================= */
 
 @media(max-width:520px) {
 
@@ -982,9 +1014,21 @@ section {
 
   }
 
-  .event-sketch {
+  .event-image {
 
-    height: 220px;
+    height: 300px;
+
+  }
+
+  .event-overlay {
+
+    padding: 16px 10px;
+
+  }
+
+  .event-overlay h3 {
+
+    font-size: 32px;
 
   }
 
@@ -1012,7 +1056,11 @@ section {
 
 <body>
 
-<!-- ENVELOPE INTRO -->
+<!-- =================================
+
+     ENVELOPE INTRO
+
+================================= -->
 
 <div class="envelope-screen" id="envelopeScreen">
 
@@ -1048,7 +1096,15 @@ section {
 
     <div class="envelope-flap"></div>
 
-    <button class="wax-button" id="openSeal" aria-label="Open wedding invitation">
+    <button
+
+      class="wax-button"
+
+      id="openSeal"
+
+      aria-label="Open wedding invitation"
+
+    >
 
       A&A
 
@@ -1064,13 +1120,17 @@ section {
 
 </div>
 
-<!-- MAIN WEDDING INVITATION -->
+<!-- =================================
+
+     MAIN WEDDING INVITATION
+
+================================= -->
 
 <div class="invitation" id="invitation">
 
 <main class="page">
 
-  <!-- FIRST PAGE: ORIGINAL WORDING, NO VINES -->
+  <!-- FIRST PAGE -->
 
   <section class="hero" id="home">
 
@@ -1148,7 +1208,11 @@ section {
 
   </section>
 
-  <!-- OUR STORY -->
+  <!-- =================================
+
+       OUR STORY
+
+  ================================= -->
 
   <section>
 
@@ -1186,7 +1250,11 @@ section {
 
   </section>
 
-  <!-- CELEBRATION DETAILS -->
+  <!-- =================================
+
+       CELEBRATION DETAILS
+
+  ================================= -->
 
   <section class="olive-section">
 
@@ -1210,33 +1278,45 @@ section {
 
       <div class="event-card">
 
-        <img
+        <div class="event-image">
 
-          class="event-sketch"
+          <img
 
-          src="ceremony-sketch.png"
+            class="event-sketch"
 
-          alt="Sketch of San Jose Church"
+            src="ceremony-sketch.png"
 
-          onerror="this.style.display='none'"
+            alt="Sketch of San Jose Church"
 
-        >
+            onerror="this.style.display='none'"
 
-        <div class="symbol">♧</div>
+          >
 
-        <h3>Ceremony</h3>
+          <div class="event-overlay">
 
-        <p class="small-caps">4:30 PM</p>
+            <div class="symbol">♧</div>
 
-        <p>
+            <h3>Ceremony</h3>
 
-          <strong>San Jose Church</strong>
+            <p class="small-caps">
 
-          <br>
+              4:30 PM
 
-          Kelakam
+            </p>
 
-        </p>
+            <p>
+
+              <strong>San Jose Church</strong>
+
+              <br>
+
+              Kelakam
+
+            </p>
+
+          </div>
+
+        </div>
 
         <a
 
@@ -1246,7 +1326,9 @@ section {
 
           rel="noopener"
 
-          href="https://www.google.com/maps/search/?api=1&query=San+Jose+Church+Kelakam+Kerala+India">
+          href="https://www.google.com/maps/search/?api=1&query=San+Jose+Church+Kelakam+Kerala+India"
+
+        >
 
           View Location
 
@@ -1258,33 +1340,45 @@ section {
 
       <div class="event-card">
 
-        <img
+        <div class="event-image">
 
-          class="event-sketch"
+          <img
 
-          src="reception-sketch.png"
+            class="event-sketch"
 
-          alt="Sketch of St. George Conventional Centre"
+            src="reception-sketch.png"
 
-          onerror="this.style.display='none'"
+            alt="Sketch of St. George Conventional Centre"
 
-        >
+            onerror="this.style.display='none'"
 
-        <div class="symbol">❧</div>
+          >
 
-        <h3>Reception</h3>
+          <div class="event-overlay">
 
-        <p class="small-caps">To follow</p>
+            <div class="symbol">❧</div>
 
-        <p>
+            <h3>Reception</h3>
 
-          <strong>St. George Conventional Centre</strong>
+            <p class="small-caps">
 
-          <br>
+              To Follow
 
-          Kelakam
+            </p>
 
-        </p>
+            <p>
+
+              <strong>St. George Conventional Centre</strong>
+
+              <br>
+
+              Kelakam
+
+            </p>
+
+          </div>
+
+        </div>
 
         <a
 
@@ -1294,7 +1388,9 @@ section {
 
           rel="noopener"
 
-          href="https://www.google.com/maps/search/?api=1&query=St+George+Conventional+Centre+Kelakam+Kerala+India">
+          href="https://www.google.com/maps/search/?api=1&query=St+George+Conventional+Centre+Kelakam+Kerala+India"
+
+        >
 
           View Location
 
@@ -1306,7 +1402,11 @@ section {
 
   </section>
 
-  <!-- COUNTDOWN -->
+  <!-- =================================
+
+       WEDDING COUNTDOWN
+
+  ================================= -->
 
   <section>
 
@@ -1366,63 +1466,11 @@ section {
 
   </section>
 
-  <!-- CLOSING MESSAGE -->
+  <!-- =================================
 
-  <section class="olive-section">
+       FINAL SAVE THE DATE PAGE
 
-    <!-- NEW PHOTO ABOVE THE CLOSING MESSAGE -->
-
-    <img
-
-      class="closing-photo"
-
-      src="couple-2.jpg"
-
-      alt="Anndriya and Arbin"
-
-      onerror="this.style.display='none'"
-
-    >
-
-    <h2 class="section-title">
-
-      A Little Note
-
-    </h2>
-
-    <p class="intro">
-
-      Your presence and blessings are the most
-
-      precious gifts we could ask for.
-
-      We look forward to celebrating this
-
-      special day with you.
-
-    </p>
-
-    <div style="font-size:45px;margin:25px">
-
-      ❦
-
-    </div>
-
-    <p class="small-caps">
-
-      With love & gratitude
-
-    </p>
-
-    <div class="names" style="font-size:58px;color:#fffaf0">
-
-      Anndriya & Arbin
-
-    </div>
-
-  </section>
-
-  <!-- FINAL PAGE -->
+  ================================= -->
 
   <section class="closing">
 
@@ -1452,6 +1500,8 @@ section {
 
   </section>
 
+  <!-- FOOTER -->
+
   <div class="footer">
 
     Made with love · Anndriya & Arbin
@@ -1462,7 +1512,11 @@ section {
 
 </div>
 
-<!-- JAVASCRIPT -->
+<!-- =================================
+
+     JAVASCRIPT
+
+================================= -->
 
 <script>
 
